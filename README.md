@@ -1,5 +1,5 @@
-[1:36 PM, 12/20/2026] Pandit Ji: Employee Attendance & Payroll Dashboard using Microsoft Excel, Pivot Tables, Formulas, and Data Visualization.
-[1:38 PM, 12/20/2026] Pandit Ji: HR Employee Attendance & Payroll Dashboard
+ Employee Attendance & Payroll Dashboard using Microsoft Excel, Pivot Tables, Formulas, and Data Visualization.
+ HR Employee Attendance & Payroll Dashboard
 
 📊 Project Overview
 
